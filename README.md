@@ -1,106 +1,130 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05060b,50:101a35,100:00d9ff&height=200&section=header&text=BRIJ%20PATEL&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=ENGINEERING%20INTELLIGENCE&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,30:111827,60:082f49,100:06b6d4&text=BRIJ%20PATEL&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=AI%20ENGINEERING%20%2F%20NEURAL%20SYSTEMS&descAlignY=58&descSize=18&animation=twinkling" />
 
-# BRIJ PATEL
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=700&color=00F5FF&center=true&vCenter=true&width=700&lines=INITIALIZING+INTELLIGENCE...;MACHINE+LEARNING+%7C+DEEP+LEARNING;EXPLORING+LLMs+%26+AGENTIC+AI;BUILDING+SYSTEMS+BEYOND+THE+NOTEBOOK;THINK.+ENGINEER.+DEPLOY." />
 
-### `AI ENGINEERING` · `MACHINE LEARNING` · `GENERATIVE AI`
+<br/>
 
-<a href="https://github.com/brij-ptl"><img src="https://img.shields.io/badge/GitHub-05060b?style=for-the-badge&logo=github&logoColor=00eaff" /></a>
-<a href="https://www.linkedin.com/in/brij-patel-6478b732a"><img src="https://img.shields.io/badge/LinkedIn-05060b?style=for-the-badge&logo=linkedin&logoColor=00eaff" /></a>
-<a href="mailto:brijpatel.270@gmail.com"><img src="https://img.shields.io/badge/Email-05060b?style=for-the-badge&logo=gmail&logoColor=00eaff" /></a>
-<a href="https://leetcode.com/u/brijptl/"><img src="https://img.shields.io/badge/LeetCode-05060b?style=for-the-badge&logo=leetcode&logoColor=00eaff" /></a>
-<a href="https://www.codechef.com/users/brijptl"><img src="https://img.shields.io/badge/CodeChef-05060b?style=for-the-badge&logo=codechef&logoColor=00eaff" /></a>
+<a href="https://github.com/brij-ptl"><img src="https://img.shields.io/badge/GITHUB-00E5FF?style=for-the-badge&logo=github&logoColor=black"/></a>
+<a href="https://www.linkedin.com/in/brij-patel-6478b732a"><img src="https://img.shields.io/badge/LINKEDIN-00E5FF?style=for-the-badge&logo=linkedin&logoColor=black"/></a>
+<a href="mailto:brijpatel.270@gmail.com"><img src="https://img.shields.io/badge/CONTACT-00E5FF?style=for-the-badge&logo=gmail&logoColor=black"/></a>
+<a href="https://leetcode.com/u/brijptl/"><img src="https://img.shields.io/badge/LEETCODE-00E5FF?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=45F5FF&center=true&vCenter=true&width=650&lines=Building+intelligent+systems.;Exploring+the+architecture+behind+LLMs.;Learning+to+engineer+autonomous+AI+agents.;From+data+to+deployed+applications." alt="Typing SVG" />
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake"/>
 
 </div>
 
 ---
 
-## `01` / THE ENGINEER
+<div align="center">
+
+# ◈ SYSTEM OVERVIEW
+
+`AI ENGINEERING` &nbsp; `MACHINE LEARNING` &nbsp; `GENERATIVE AI`
+
+</div>
 
 I build machine learning applications in Python, from data preparation and model development to APIs and interfaces.
 
-Currently exploring **Deep Learning, Transformer Architectures, Generative AI, Large Language Models and Agentic AI**, with an emphasis on understanding the systems behind the abstractions.
+My current direction is **Deep Learning, Natural Language Processing, Transformer Architectures, Generative AI, LLMs and Agentic AI**.
 
-> Engineering intelligence. Building with intent.
+I am interested in understanding how intelligent systems work internally and engineering them into usable applications.
 
 ---
 
-## `02` / SELECTED SYSTEMS
+<div align="center">
+
+# ◈ NEURAL NETWORK INTERFACE
+
+<img src="https://media.giphy.com/media/3o7btZ3T6y3JTmjg4w/giphy.gif" width="420" alt="Abstract animated technology visual"/>
+
+</div>
+
+---
+
+# ◈ PROJECT DATABASE
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ◈ Nidaan+
+### 01 / NIDAAN+
 
 **Healthcare Intelligence Platform**
 
-Health risk screening platform with report OCR across 16 disease modules.
+Health risk screening platform with report OCR and 16 disease modules.
 
-- FastAPI · scikit-learn · SHAP
-- Next.js · TypeScript
-- Admin panel, symptom checker, dashboard and history features.
+`FastAPI` `Scikit-learn` `SHAP` `Next.js`
 
-**DATA STATUS:** 3 modules use public datasets; 13 use synthetic demo data.
+- Admin panel
+- Rule-based symptom checker
+- Dashboard and history
 
-<a href="https://github.com/brij-ptl/AI_MDP">↗ EXPLORE REPOSITORY</a>
+**Data:** 3 public-dataset modules; 13 synthetic demo modules.
+
+<a href="https://github.com/brij-ptl/AI_MDP">ACCESS REPOSITORY ↗</a>
 
 </td>
 <td width="50%" valign="top">
 
-### ◈ MediSphere
+### 02 / MEDISPHERE
 
 **Healthcare Platform Engineering**
 
-Healthcare web platform that separates ML code from its API.
+Healthcare platform separating ML components from API services.
 
-- FastAPI · PostgreSQL
-- SQLAlchemy · Next.js · Docker
-- Engineering focus on concurrent bookings, stock and payments.
+`FastAPI` `PostgreSQL` `SQLAlchemy` `Next.js`
 
-**STATUS:** Training pipeline written; disease models not yet trained.
+- Concurrent booking workflows
+- Stock and payment engineering
+- Training pipeline written
 
-<a href="https://github.com/brij-ptl/MediSphere">↗ EXPLORE REPOSITORY</a>
+**Status:** Disease models not yet trained.
+
+<a href="https://github.com/brij-ptl/MediSphere">ACCESS REPOSITORY ↗</a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ◈ Medical Disease Prediction
+### 03 / MEDICAL PREDICTION
 
 **Machine Learning Applications**
 
-Breast cancer, diabetes and heart disease classifiers served through an API with generated reports.
+Breast cancer, diabetes and heart disease classifiers.
 
-- Python · scikit-learn
-- FastAPI · HTML · CSS · JavaScript
-- Training scripts, API and web interface.
+`Python` `Scikit-learn` `FastAPI`
 
-**STATUS:** Learning build using public datasets; not a diagnostic tool.
+- Model training scripts
+- API development
+- Web interface
 
-<a href="https://github.com/brij-ptl/CodeAlpha_DiseasePredictionFromMedicalData">↗ EXPLORE REPOSITORY</a>
+**Purpose:** Learning with public datasets, not clinical diagnosis.
+
+<a href="https://github.com/brij-ptl/CodeAlpha_DiseasePredictionFromMedicalData">ACCESS REPOSITORY ↗</a>
 
 </td>
 <td width="50%" valign="top">
 
-### ◈ NudgiFi
+### 04 / NUDGIFI
 
-**Human Activity Recognition**
+**Behaviour AI Research**
 
-Group study investigating how short windows of phone motion data can identify activities.
+Group study on human activity recognition using phone motion data.
 
-- WISDM dataset
+`WISDM` `Python` `Machine Learning`
+
 - Window-length comparison
 - Tree-based models
-- Evaluation on previously unseen people.
+- Unseen-person evaluation
 
-**STATUS:** Work started. No results claimed yet.
+**Status:** Work in progress; no results claimed.
 
-<a href="https://github.com/brij-ptl/nudgifi-task1-ba-g1">↗ EXPLORE REPOSITORY</a>
+<a href="https://github.com/brij-ptl/nudgifi-task1-ba-g1">ACCESS REPOSITORY ↗</a>
 
 </td>
 </tr>
@@ -108,79 +132,79 @@ Group study investigating how short windows of phone motion data can identify ac
 
 ---
 
-## `03` / TECHNOLOGY MATRIX
-
 <div align="center">
 
-**PROGRAMMING**
+# ◈ TECHNOLOGY CORE
 
-<img src="https://skillicons.dev/icons?i=python,cpp,ts,postgres&theme=dark" alt="Programming technologies" />
-
-**ENGINEERING & TOOLS**
-
-<img src="https://skillicons.dev/icons?i=fastapi,nextjs,react,docker,git,github,vscode&theme=dark" alt="Engineering tools" />
+<img src="https://skillicons.dev/icons?i=python,cpp,ts,postgres,fastapi,nextjs,react,docker,git,github,vscode&theme=dark&perline=6" />
 
 </div>
 
-| Domain | Technologies |
-|:---|:---|
+| SYSTEM | TECHNOLOGIES |
+|---|---|
 | Languages | Python, C++, SQL, TypeScript |
-| Machine Learning | scikit-learn, NumPy, Pandas, XGBoost, SHAP |
+| Machine Learning | Scikit-learn, NumPy, Pandas, XGBoost, SHAP |
 | Visualization | Matplotlib, Seaborn |
-| Backend & Data | FastAPI, SQLAlchemy, PostgreSQL |
-| Tools | Git, GitHub, Docker, Jupyter |
-| Exploring | PyTorch, Transformers, LLM applications, AI agents |
+| Backend | FastAPI, SQLAlchemy, PostgreSQL |
+| Engineering | Git, GitHub, Docker, Jupyter |
+| Exploring | PyTorch, Transformers, LLMs, AI Agents |
 
 ---
 
-## `04` / CURRENT RESEARCH DIRECTION
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=UNDERSTANDING+TRANSFORMERS;EXPLORING+LLM+ARCHITECTURES;BUILDING+AI+AGENTS;ENGINEERING+INTELLIGENT+SYSTEMS" alt="Current research direction" />
+# ◈ ACTIVE RESEARCH MODULES
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2200&pause=600&color=8B5CF6&center=true&vCenter=true&width=650&lines=TRANSFORMER+ARCHITECTURES;LARGE+LANGUAGE+MODELS;RETRIEVAL+AUGMENTED+GENERATION;AUTONOMOUS+AI+AGENTS;DEEP+LEARNING+SYSTEMS" />
 
 </div>
 
 ```python
-class EngineeringDirection:
+class FutureSystems:
 
-    foundation = [
+    foundations = [
         "Machine Learning",
         "Deep Learning",
         "Natural Language Processing"
     ]
 
-    exploring = [
-        "Transformer Architectures",
+    research = [
+        "Transformers",
         "Large Language Models",
         "Retrieval Augmented Generation",
-        "Agentic AI Systems"
+        "Agentic AI"
     ]
 
-    objective = "Understand. Engineer. Deploy."
+    mission = "Understand. Engineer. Deploy."
 ```
 
 ---
 
-## `05` / ENGINEERING PHILOSOPHY
-
-> A model score means little until I know where the data came from, how it was split and where the model fails.
-
-I believe in understanding the fundamentals, validating assumptions, and building systems that work beyond a notebook.
-
-**Also working on:** Data Structures & Algorithms in C++.
-
-<a href="https://github.com/brij-ptl/Problem-Solving">↗ EXPLORE MY PROBLEM-SOLVING REPOSITORY</a>
-
----
-
-## `06` / CONTRIBUTION ACTIVITY
+# ◈ ENGINEERING PRINCIPLE
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=brij-ptl&bg_color=05060b&color=45f5ff&line=8b5cf6&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+### "A model score means little until you understand where the data came from, how it was split, and where the model fails."
 
-<img src="https://raw.githubusercontent.com/brij-ptl/brij-ptl/output/snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
+</div>
+
+I believe in understanding fundamentals, validating assumptions and building systems that work beyond a notebook.
+
+**Currently solving:** Data Structures & Algorithms in C++.
+
+<a href="https://github.com/brij-ptl/Problem-Solving">EXPLORE PROBLEM SOLVING ↗</a>
+
+---
+
+<div align="center">
+
+# ◈ CONTRIBUTION MATRIX
+
+<img src="https://github-readme-stats.vercel.app/api?username=brij-ptl&show_icons=true&theme=transparent&hide_border=true&title_color=00E5FF&icon_color=8B5CF6&text_color=CBD5E1" width="49%" alt="GitHub statistics"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brij-ptl&layout=compact&theme=transparent&hide_border=true&title_color=00E5FF&text_color=CBD5E1" width="41%" alt="Most used languages"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=brij-ptl&bg_color=020617&color=00E5FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity"/>
 
 </div>
 
@@ -188,16 +212,16 @@ I believe in understanding the fundamentals, validating assumptions, and buildin
 
 <div align="center">
 
-## `LET'S BUILD WHAT'S NEXT.`
+# ◈ CONNECTION ESTABLISHED
 
 <a href="mailto:brijpatel.270@gmail.com">
-<img src="https://img.shields.io/badge/CONNECT_WITH_ME-00D9FF?style=for-the-badge&logo=minutemailer&logoColor=05060b" alt="Connect with me" />
+<img src="https://img.shields.io/badge/INITIATE%20CONNECTION-00E5FF?style=for-the-badge&logo=minutemailer&logoColor=black"/>
 </a>
 
 <br/><br/>
 
-<sub>ENGINEERED WITH CURIOSITY · BRIDGED BY CODE · POWERED BY INTELLIGENCE</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:06b6d4,50:082f49,100:020617&section=footer&animation=twinkling" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,50:101a35,100:05060b&height=100&section=footer" width="100%" />
+<sub>BRIJ PATEL · ENGINEERING INTELLIGENCE · 2026</sub>
 
 </div>
