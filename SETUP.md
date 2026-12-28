@@ -12,8 +12,9 @@ git remote add origin https://github.com/brij-ptl/brij-ptl.git
 git push -u origin main
 ```
 
-3. Open the **Actions** tab and wait for `contribution-animation` to finish. The bottom image stays broken until then.
-4. Check the profile on a laptop and a phone, in light and dark mode.
+3. In repo **Settings → Actions → General → Workflow permissions**, enable **Read and write permissions** so the snake workflow can push to the `output` branch.
+4. Open the **Actions** tab and run `contribution-animation` (or wait for its 6-hour schedule). The snake reads GitHub's eligible contribution graph (default-branch commits linked to your GitHub email), so updates appear periodically rather than immediately after every push.
+5. Check the profile on a laptop and a phone, in light and dark mode.
 
 ## Update
 - Text: edit `README.md`.
@@ -26,7 +27,7 @@ python scripts/build_hero.py
 ```
 
 ## Rules to keep it honest
-- Move a tool out of "Exploring next" only when a public repo uses it.
+- Move a tool out of "Current learning direction" only when a public repo uses it.
 - Add a metric only with the dataset, split method and code that produced it.
 
 ## Website
@@ -36,5 +37,5 @@ npm install
 npm run dev      # local preview
 npm run build    # production check
 ```
-Before pushing: repo **Settings → Pages → Source → GitHub Actions**. Commit `site/package-lock.json` (the workflow needs it).
+Before deploying: repo **Settings → Pages → Build and deployment → Source → GitHub Actions**. Commit `site/package-lock.json` (the workflow needs it).
 The site will be at https://brij-ptl.github.io/brij-ptl/. No environment variables are needed.
