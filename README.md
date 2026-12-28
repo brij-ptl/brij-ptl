@@ -1,138 +1,68 @@
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero.svg" width="100%" alt="Brij Patel. Machine learning, built end to end: data, models, APIs and interfaces.">
+</picture>
 
-<div align="center">
+<h3 align="center"><a href="https://brij-ptl.github.io/brij-ptl/">Enter the animated portfolio</a></h3>
 
-<img src="assets/neural-network-3d.gif" width="100%" alt="Animated 3D neural network"/>
+<p align="center">
+  <a href="https://github.com/brij-ptl">GitHub</a> &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/brij-patel-6478b732a">LinkedIn</a> &nbsp;&nbsp;
+  <a href="mailto:brijpatel.270@gmail.com">Email</a> &nbsp;&nbsp;
+  <a href="https://leetcode.com/u/brijptl/">LeetCode</a> &nbsp;&nbsp;
+  <a href="https://www.codechef.com/users/brijptl">CodeChef</a>
+</p>
 
-<br/>
+I build machine learning applications in Python, from data preparation to a FastAPI backend and a web interface. I am working towards language models and AI agents, and I want to understand how they work inside, not only how to call them.
 
-# BRIJ PATEL
+## Selected work
 
-### AI ENGINEERING · MACHINE LEARNING · GENERATIVE AI
+### [Nidaan+](https://github.com/brij-ptl/AI_MDP) · team project
+Health risk screening platform with report OCR across 16 disease modules.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Machine+Learning+Applications;Exploring+Deep+Learning+and+NLP;Learning+Transformer+Architectures;Exploring+LLMs+and+Agentic+AI" alt="Animated introduction"/>
+- **Stack:** FastAPI, scikit-learn, SHAP, Next.js, TypeScript
+- **My part:** admin panel features, rule-based symptom checker, dashboard and history screens
+- **Limits:** 3 modules use public datasets and 13 use synthetic demo data. It is not clinically validated.
 
-<br/>
+### [Medical disease prediction](https://github.com/brij-ptl/CodeAlpha_DiseasePredictionFromMedicalData)
+Breast cancer, diabetes and heart disease classifiers served through an API with generated reports.
 
-<a href="https://github.com/brij-ptl">GitHub</a> ·
-<a href="https://www.linkedin.com/in/brij-patel-6478b732a">LinkedIn</a> ·
-<a href="mailto:brijpatel.270@gmail.com">Email</a> ·
-<a href="https://leetcode.com/u/brijptl/">LeetCode</a>
+- **Stack:** Python, scikit-learn, FastAPI, HTML, CSS, JavaScript
+- **My part:** training script, API and web interface
+- **Limits:** a learning build on public datasets, not a diagnostic tool
 
-</div>
+### [MediSphere](https://github.com/brij-ptl/MediSphere)
+Healthcare web platform that keeps its ML code separate from its API.
 
----
+- **Stack:** FastAPI, PostgreSQL, SQLAlchemy, Next.js, Docker
+- **Engineering focus:** safe handling of concurrent bookings, stock and payments
+- **Status:** training pipeline written; disease models not yet trained
 
-## ABOUT
+## Currently building
 
-I build machine learning applications in Python, working across data preparation, model development, APIs and application interfaces.
+**[How few seconds of phone motion data can identify an activity?](https://github.com/brij-ptl/nudgifi-task1-ba-g1)**
+A group study using the WISDM dataset: compare window lengths, train tree-based models, and test on people the model has never seen. Just started, so no results yet.
 
-My current learning direction includes Deep Learning, Natural Language Processing, Transformer Architectures, Large Language Models and Agentic AI.
+## Toolkit
 
-I value understanding the fundamentals behind a model and building systems that work beyond a notebook.
-
----
-
-## SELECTED PROJECTS
-
-### 01 — Nidaan+
-
-Healthcare risk-screening platform with report OCR and 16 disease modules.
-
-**Technologies:** Python, FastAPI, scikit-learn, SHAP, Next.js, TypeScript.
-
-**Work:** Admin panel, rule-based symptom checker, dashboard and history features.
-
-**Data status:** 3 modules use public datasets; 13 use synthetic demonstration data. Not clinically validated.
-
-[Repository →](https://github.com/brij-ptl/AI_MDP)
-
----
-
-### 02 — MediSphere
-
-Healthcare platform with machine learning components separated from API services.
-
-**Technologies:** FastAPI, PostgreSQL, SQLAlchemy, Next.js, Docker.
-
-**Engineering focus:** Booking workflows, inventory and payment-related functionality.
-
-**Status:** Training pipeline written; disease models not yet trained.
-
-[Repository →](https://github.com/brij-ptl/MediSphere)
-
----
-
-### 03 — Medical Disease Prediction
-
-Machine learning application for breast cancer, diabetes and heart disease prediction.
-
-**Technologies:** Python, scikit-learn, FastAPI, HTML, CSS, JavaScript.
-
-**Work:** Model training scripts, API and web interface.
-
-**Scope:** Learning project using public datasets; not a diagnostic tool.
-
-[Repository →](https://github.com/brij-ptl/CodeAlpha_DiseasePredictionFromMedicalData)
-
----
-
-### 04 — NudgiFi
-
-Group project studying human activity recognition using phone motion data.
-
-**Focus:** WISDM dataset, window-length comparison, tree-based models and evaluation on unseen people.
-
-**Status:** Work in progress. No performance results claimed.
-
-[Repository →](https://github.com/brij-ptl/nudgifi-task1-ba-g1)
-
----
-
-## TECHNICAL TOOLKIT
-
-| Area | Technologies |
-|---|---|
-| Programming | Python, C++, SQL, TypeScript |
-| Data | NumPy, Pandas |
-| Machine Learning | scikit-learn, XGBoost, SHAP |
-| Visualization | Matplotlib, Seaborn |
-| Backend | FastAPI, SQLAlchemy |
-| Database | PostgreSQL |
+| Area | Tools |
+|:--|:--|
+| Languages | Python, C++, SQL, TypeScript |
+| Machine learning | scikit-learn, NumPy, Pandas, XGBoost, SHAP |
+| Data views | Matplotlib, Seaborn |
+| Backend and data | FastAPI, SQLAlchemy, PostgreSQL |
 | Tools | Git, GitHub, Docker, Jupyter |
+| Learning | Deep learning, NLP, transformers, LLM applications, agentic AI |
 
-### Currently learning
+## How I work
 
-Deep Learning · NLP · Transformers · LLM Applications · Agentic AI
+A model score means little until I know where the data came from, how it was split and where the model fails.
 
----
+I practise data structures and algorithms in C++: [see my solutions](https://github.com/brij-ptl/Problem-Solving).
 
-## ENGINEERING PRINCIPLE
+## Contribution activity
 
-> A model score means little until you understand the data, the split, and where the model fails.
-
-I focus on fundamentals, experimentation, validation and practical implementation.
-
-**Problem solving:** C++ and Data Structures & Algorithms.
-
-[Explore problem-solving repository →](https://github.com/brij-ptl/Problem-Solving)
-
----
-
-<div align="center">
-
-## CONTRIBUTION ACTIVITY
-
-<img src="https://raw.githubusercontent.com/brij-ptl/brij-ptl/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Actual GitHub contribution graph animation"/>
-
-<br/>
-
-<sub>Generated from GitHub contribution activity · Automatically refreshed through GitHub Actions</sub>
-
-<br/><br/>
-
-<a href="https://github.com/brij-ptl">
-VIEW GITHUB REPOSITORIES →
-</a>
-
-</div>
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brij-ptl/brij-ptl/output/snake-dark.svg">
+  <img width="100%" alt="Animation moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/brij-ptl/brij-ptl/output/snake.svg">
+</picture>
